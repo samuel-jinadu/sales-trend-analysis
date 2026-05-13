@@ -1,0 +1,6 @@
+Segment,Commercial art gallery manager,"Engineer, agricultural",English as a foreign language teacher,Recycling officer,"Teacher, music"
+Commercial art gallery manager,1.000,0.944,0.929,0.947,0.952
+"Engineer, agricultural",0.944,1.000,0.927,0.958,0.962
+English as a foreign language teacher,0.929,0.927,1.000,0.946,0.951
+Recycling officer,0.947,0.958,0.946,1.000,0.952
+"Teacher, music",0.952,0.962,0.951,0.952,1.000
