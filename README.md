@@ -64,13 +64,12 @@ jupyter notebook
 
 ## 📊 Visualization
 [![Sales Trend Dashboard](https://public.tableau.com/static/images/Sa/SalesTrendAnalysis_17787623615740/Dashboard1/1.png)](https://public.tableau.com/views/SalesTrendAnalysis_17787623615740/Dashboard1)
+
 [🔗 Open interactive dashboard](https://public.tableau.com/views/SalesTrendAnalysis_17787623615740/Dashboard1)
 
 Tableau dashboards provide interactive exploration of:
 - Sales trends and forecasts
-- Regional performance metrics
 - Product performance analysis
-- Customer insights
 
 ## 📝 Usage
 
